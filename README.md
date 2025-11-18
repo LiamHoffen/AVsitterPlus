@@ -1,3 +1,5 @@
+**Reason for Fork** - I'm attempting to convert the existing LSL code over to SLua, in expectation of the SLua release on the main grid in coming months.
+
 # [AVsitterPlus](https://avsitterplus.github.io)™
 
 Repository for [AVsitterPlus](https://avsitterplus.github.io)&trade; - a furniture pose system for [Second Life](https://www.secondlife.com)&reg; and [OpenSim](https://en.wikipedia.org/wiki/OpenSimulator), written in [LSL](https://wiki.secondlife.com/wiki/LSL_Portal).
